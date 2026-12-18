@@ -12,10 +12,10 @@ UPLOAD_DIR = DATA_DIR / "uploads"
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
 # Application settings
-APP_NAME = "DataSentinel AI"
+APP_NAME = "DataVigil AI"
 APP_VERSION = "1.0.0"
 
-PAGE_TITLE = "DataSentinel AI - Data Quality Intelligence"
+PAGE_TITLE = "DataVigil AI - Intelligent Data Quality Platform"
 PAGE_ICON = "🛡️"
 LAYOUT = "wide"
 

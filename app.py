@@ -152,7 +152,7 @@ if "file_name" not in st.session_state:
 # HEADER
 # --------------------------------------------------
 
-st.title("🛡️ DataSentinel AI")
+st.title("🛡️ DataVigil AI")
 
 st.markdown(
     "### Intelligent Data Quality and Anomaly Detection Platform"
@@ -174,7 +174,7 @@ st.divider()
 
 with st.sidebar:
 
-    st.title("🛡️ DataSentinel")
+    st.title("🛡️ DataVigil AI")
 
     st.markdown("### Navigation")
 
@@ -209,7 +209,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.caption("DataSentinel AI | Built with Python and Streamlit")
+    st.caption("DataVigil AI | Built with Python and Streamlit")
 
 
 # --------------------------------------------------
