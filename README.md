@@ -55,7 +55,8 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-[Launch DataVigil AI](https://datasentinel-ai-f5jaunevgrbslrxnxh4cyc.streamlit.app/)
+
+[Launch DataVigil AI](https://datavigil-ai-etgeerbhohg4rdfa3mwas6.streamlit.app/)
 
 ## 🧠 Anomaly Detection
 
