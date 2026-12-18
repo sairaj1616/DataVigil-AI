@@ -1,109 +1,72 @@
-# 🛡️ DataSentinel AI
+# 🛡️ DataVigil AI
 
-### Intelligent Data Quality & Anomaly Detection Platform
+**Intelligent Data Quality Monitoring & Anomaly Detection Platform**
 
-DataSentinel AI is a Python-based data quality monitoring platform designed to analyze datasets, identify data-quality issues, detect unusual records using machine learning, and generate actionable recommendations.
+DataVigil AI is a Python-based data quality analysis platform that helps users inspect datasets, identify data-quality issues, detect unusual records using machine learning, and generate actionable recommendations.
 
 ## 🚀 Features
 
-- **Dataset Upload:** Supports CSV and Excel datasets.
-- **Data Profiling:** Analyzes columns, data types, missing values and statistical summaries.
-- **Data Validation:** Detects missing values, duplicate records, empty columns, whitespace issues and infinite values.
-- **Anomaly Detection:** Uses Isolation Forest for unsupervised anomaly detection.
-- **Data Quality Scoring:** Calculates a heuristic data quality score.
-- **AI Insights:** Generates rule-based explanations and recommendations.
-- **Interactive Dashboard:** Visualizes dataset statistics and analysis results.
-- **Report Export:** Downloads anomaly, validation and insight reports as CSV files.
+- **Data Profiling:** Analyze dataset structure, data types, missing values and statistical summaries.
+- **Data Validation:** Identify missing values, duplicate records, empty columns, whitespace issues and infinite values.
+- **Anomaly Detection:** Detect unusual records using the Isolation Forest algorithm.
+- **Data Quality Score:** Generate a heuristic score based on detected data-quality issues.
+- **Data Intelligence:** Provide rule-based findings and recommendations.
+- **Interactive Dashboard:** Explore analysis results through a Streamlit interface.
+- **Downloadable Reports:** Export anomaly, validation and insights reports.
 
 ## 🛠️ Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Frontend | Streamlit |
-| Data Processing | Pandas, NumPy |
-| Machine Learning | Scikit-learn |
-| Visualization | Plotly |
-| File Handling | Openpyxl, xlrd |
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Plotly
+- Isolation Forest
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
-DataSentinel-AI/
+DataVigil-AI/
 ├── app.py
 ├── config/
 ├── modules/
 ├── utils/
-├── data/
 ├── assets/
+├── data/
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## ⚙️ Installation
 
-1. Clone the repository:
-
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-2. Navigate into the project:
-
-```bash
-cd DataSentinel-AI
-```
-
-3. Create a virtual environment:
-
-```bash
-python -m venv venv
-```
-
-4. Activate the environment:
-
-Windows PowerShell:
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-5. Install dependencies:
-
-```bash
+git clone https://github.com/sairaj1616/DataVigil-AI.git
+cd DataVigil-AI
 pip install -r requirements.txt
 ```
 
-6. Run the application:
+## ▶️ Run Locally
 
 ```bash
 streamlit run app.py
 ```
 
-## 📊 How It Works
+## 🌐 Live Demo
 
-1. Upload a CSV or Excel dataset.
-2. Generate a dataset profile.
-3. Identify data-quality issues.
-4. Detect anomalies using Isolation Forest.
-5. Calculate a data quality score.
-6. Review explanations and recommendations.
-7. Download analysis reports.
+[Launch DataVigil AI](https://datasentinel-ai-f5jaunevgrbslrxnxh4cyc.streamlit.app/)
 
-## 🔮 Future Enhancements
+## 🧠 Anomaly Detection
 
-- Automated data cleaning.
-- Multiple anomaly detection algorithms.
-- Generative AI data analyst assistant.
-- Explainable AI integration.
-- Data drift monitoring.
-- Database connectivity and REST API.
-- Cloud deployment.
+DataVigil AI uses Isolation Forest, an unsupervised machine learning algorithm, to identify unusual records in numerical datasets.
 
-## 👨‍💻 Project Status
+## 📌 Project Status
 
-Initial working version – under development.
+Initial working version deployed using Streamlit Community Cloud.
 
-## 📄 License
+## 👨‍💻 Developer
 
-This project is available for educational and portfolio purposes.
+**Sairajesh V**
+
+GitHub: [sairaj1616](https://github.com/sairaj1616)
